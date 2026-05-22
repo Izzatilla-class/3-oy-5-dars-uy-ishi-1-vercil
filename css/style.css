@@ -1,0 +1,48 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Montserrat;
+}
+
+ul{
+    list-style: none;
+}
+
+a{
+    text-decoration: none;
+    color: black;
+}
+
+.continer{
+    width: 1120px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.nav-links{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+}
+
+.navbar{
+    padding:  31px 32px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.navbar img{
+    padding-top: 5px;
+left: 160px;
+}
+
+.nav-links button{
+    background-color: orange;
+    color: aliceblue;
+    padding: 10px 21px;
+    border-radius: 50px;
+    border: 3px solid orange;
+}
